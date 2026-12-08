@@ -1,0 +1,10 @@
+scripts/logs/
+**/target/
+**/node_modules/
+frontend/dist/
+**/.venv-win/
+**/.venv/
+**/__pycache__/
+*.pyc
+.DS_Store
+.env.local
